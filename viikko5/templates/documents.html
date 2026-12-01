@@ -62,6 +62,8 @@
                 installs dependencies, applies the database schema, updates and checks the nginx configuration, and then restarts the chat service </p>
                 Deployment is verified by checking that the application is running and responding to requests and its version number matches the expected version. </p>
 
+            <p>Workflow file can be found at root of linux_course repository at github: <a href="https://github.com/Tupsupipo/linux_course/blob/main/.github/workflows/ci-cd.yml"> ci-cd.yml</a></p>
+
           <h3> Linux users, database users, file ownership and permissions you used, and where the secrets are stored:</h3>
             <p> The application runs as the user 'chatapp', which is a system user with no login shell. The application files are owned by 'chatapp' and have 
                 permissions set to "750" for directories and "640" for files.  The database user is also 'chatapp@localhost', and it has access only 
