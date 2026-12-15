@@ -1,0 +1,36 @@
+CVE-2026-119977
+CVSS:8.1
+
+WordPress Core contains a remote code execution vulnerability. This is present in many old versions from 4.7 to 7.1.3. Updating the WordPress gives 
+an opportunity for a attacker to guess temporal install path and execute malicious PHP code on the server.
+
+WordPress released a patch for the vulnerability in version 7.1.4 on 28.10.2026. CISA added it to its KEV list on 3.11.2026. Exploitation began almost 
+immediately after disclosure.
+
+
+
+CVE-2026-109618
+CVSS:9.2
+
+Also known as "PHP2Shell" is a critical remote code execution vulnerability in PHP interpreter, that allows attackers to execute code on the server 
+before any application-level code runs. Because of this there are no application-level authentication, input sanitization or other security counter 
+measurements. Successful exploitation grants attackers command execution as a web server user like www-data or similar ones used.
+
+CISA added it to its KEV list on 26.10.2026. Exploitation was seen immediately after. Patch fixing the vulnerability was released on 21.10.2026
+
+D:
+
+CVE-2026-111497		
+CVSS:9.8
+
+Also known as "Node2Shell" and "HTTP2Shell"
+Node.js has a critical buffer overflow vulnerability in included Brotli library. Sending a crafted Brotli compressed HTTP request corrupts server 
+memory, allowing an attacker to crash the service or execute remote code on the server.
+Brotli is a compression library developed by Google and it can also be found in Python, .NET and various Proxies and runtimes, so this is not only 
+limited to Node.js
+
+CVE-2026-42533
+CVSS:9.2
+
+Buffer overflow vulnerability in Nginx affecting configurations that use regex matching in the map directive. Sending crafted HTTP requests corrupts 
+server memory, allowing attacker to crash the web server or possibly execute remote code on the server.

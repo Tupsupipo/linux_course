@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <title> Week 7 </title>
+    <style>
+        html {
+            color: #f0f2f3;
+            background-image: url("fpdoor.png");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .links {
+            color: #f0f2f3;
+            background: rgba(79, 95, 109, 0.8);
+
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-top: 10px;
+            max-width: 420px;
+        }
+        details {
+            color: #f0f2f3;
+            background: rgba(3, 21, 36, 0.9);
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 12px 16px;
+            max-width: auto;
+            font-family: sans-serif;
+        }
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            list-style: none;
+        }
+    </style>
+    <H1>Klikkaa haluttu osio auki:</H1>
+    <details>
+        <summary>AppArmor</summary>
+        <h3>Pictures of the work: </h3>
+        <p>4. Testaa palvelinta ilman AppArmor-profiilia</p>
+        <img src="apparmor/4.png" alt="Picture 4" style="max-width: 100%; height: auto;">
+        <p>6. Lataa profiili ja käynnistä palvelin rajoitettuna</p>
+        <img src="apparmor/6.png" alt="Picture 6" style="max-width: 100%; height: auto;">
+        <p>Testi A: Datan lisääminen tiedoston loppuun</p>
+        <img src="apparmor/7a.png" alt="Picture 7a" style="max-width: 100%; height: auto;">
+        <p>Testi B: Tallennetun datan lukeminen</p>
+        <img src="apparmor/7b.png" alt="Picture 7b" style="max-width: 100%; height: auto;">
+        <p>Testi C: Avaaminen kirjoitettavaksi ilman append-lippua</p>
+        <img src="apparmor/7c.png" alt="Picture 7c" style="max-width: 100%; height: auto;">
+        <p>Testi D: Tiedoston luominen /tmp-hakemistoon</p>
+        <img src="apparmor/7d.png" alt="Picture 7d" style="max-width: 100%; height: auto;">
+        <p>Testi E: Järjestelmätiedoston lukeminen</p>
+        <img src="apparmor/7e.png" alt="Picture 7e" style="max-width: 100%; height: auto;">
+        <p>Testi F: Ulkopuolisen ohjelman käynnistäminen</p>
+        <img src="apparmor/7f.png" alt="Picture 7f" style="max-width: 100%; height: auto;">
+        <p>9. Tee sovelluksesta systemd-palvelu</p>
+        <img src="apparmor/8.png" alt="Picture 8" style="max-width: 100%; height: auto;">
+        <p>9. Tee sovelluksesta systemd-palvelu. Reboot testi</p>
+        <img src="apparmor/8reboot.png" alt="Picture 8 reboot" style="max-width: 100%; height: auto;">
+    </details>
+
+    <details>
+        <summary>nftables</summary>
+        <h3>Pictures of the work: </h3>
+        <p> kuvaruutukkaapaus missä näkyy porttiskannauksen tulos (eli porttiskannaus vielä ilman Linux-palvelimen omaa palomuuria)</p>
+        <img src="nftables/2.png" alt="Picture 2" style="max-width: 100%; height: auto;">
+        <p>kuvaruutukaappaus missä nft -a list ruleset -komennon tulos näkyy (eli Linuxin palomuuri on nyt toiminnassa)</p>
+        <img src="nftables/3a.png" alt="Picture 3a" style="max-width: 100%; height: auto;">
+        <p>kuvaruutukaappaus missä näkyy porttiskannauksen tulos (eli ulkopuolelta testattu portskannaus, missä A-palvelimen palomuuri estää nyt liikenteen)</p>
+        <img src="nftables/3b.png" alt="Picture 3b" style="max-width: 100%; height: auto;">
+        <p>kuvaruutukaappaus missä näkyy kyseinen tuloste (eli palomuuri on sallinut HTTP-liikenteen)</p>
+        <img src="nftables/4a.png" alt="Picture 4a" style="max-width: 100%; height: auto;">
+        <p>kuvaruutukaappaus missä näkyy ettei palvelin vastaa enää (eli palomuuri estää taas HTTP-liikenteen)</p>
+        <img src="nftables/4b.png" alt="Picture 4b" style="max-width: 100%; height: auto;">
+        <p>kuvaruutukaappaus missä näkyy ettei palvelimen A portti 8080 vastaa B:lle (eli palomuuri sallii TCP-liikenteen porttiin 8080)</p>
+        <img src="nftables/5a.png" alt="Picture 5a" style="max-width: 100%; height: auto;">
+        <p>yrityksestä kuvaruutukaappaus missä näkyy time-komennon ilmoittama n. 5s viive kunnes curl luovuttaa</p>
+        <img src="nftables/6a.png" alt="Picture 6a" style="max-width: 100%; height: auto;">
+        <p>tcpdumpista kuvaruutukaappaus, missä näkyy palomuurin vastaama TCP reset-paketti (eli palomuuri on hylännyt yhteyden REJECT-säännöllä)</p>
+        <img src="nftables/6b.png" alt="Picture 6b" style="max-width: 100%; height: auto;">
+        <p>conntrack-komennon näyttämistä verkkoyhteyksistä kuvaruutukaappaus</p>
+        <img src="nftables/7a.png" alt="Picture 7a" style="max-width: 100%; height: auto;">
+        <p>kuvaruutukaappaukset ennen yhteystilasäännön poistamista, sen poistamisen jälkeen ja palauttamisen jälkeen.</p>
+        <img src="nftables/7b.png" alt="Picture 7b" style="max-width: 100%; height: auto;">
+        <p>laskureista kaksi kuvaruutukaappausta, missä näkyy laskurit ennen ja jälkeen portskannausta</p>
+        <img src="nftables/8.png" alt="Picture 8" style="max-width: 100%; height: auto;">
+    </details>
+
+    <details>
+        <summary>CISA C</summary>
+        <p><a href="cisa/tehtava-c.html">CISA C</a></p>
+    </details>
+
+    <details>
+        <summary>CISA D</summary>
+        <p><a href="cisa/tehtava-d.html">CISA D</a></p>
+    </details>
+
+    <div class="links">
+        <p>Links:</p>
+        <p><a href="http://195.148.21.118/salainenhakukone/">           Salainen hakukone</a></p>
+      <p><a href="https://github.com/Tupsupipo/linux_course">           GitHub</a></p>
+        <p><a href="http://195.148.21.118">                             Back to the week one</a></p>
+        <p><a href="http://195.148.21.118/viikko2">                     Back to the week two</a></p>
+        <p><a href="http://195.148.21.118/viikko3">                     Back to the week three</a></p>
+        <p><a href="http://86.50.252.37/viikko4/">                      Back to the week four</a></p>
+        <p><a href="http://195.148.21.118/viikko5/">                    Back to the week five</a></p>
+    </div>
+</html>
